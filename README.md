@@ -1,6 +1,24 @@
-# Supplier Email Drafts
+<p align="center">
+  <img src="assets/logo.png" alt="Supplier Email Drafts" width="128" />
+</p>
 
-Internal procurement utility that builds one plain-text supplier email draft per company from an open-order workbook.
+<h1 align="center">Supplier Email Drafts</h1>
+
+<p align="center">Internal procurement utility that builds one plain-text supplier email draft per company from an open-order workbook.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-n%2Fa-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -53,6 +71,8 @@ The program prints the number of suppliers and order items written.
 - Do not store workbooks or generated drafts that contain live order, price, or supplier data in this repository.
 - This repository has no `LICENSE` file.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -103,6 +123,8 @@ Das Programm gibt die Anzahl der geschriebenen Lieferanten und Bestellpositionen
 - Die Sprachregel kann einen Lieferanten falsch einordnen, wenn die Rechtsform fehlt oder ein nicht deutscher Name eine der gesuchten Abkürzungen enthält.
 - Arbeitsmappen und erzeugte Entwürfe mit echten Bestell-, Preis- oder Lieferantendaten gehören nicht in dieses Repository.
 - Dieses Repository enthält keine `LICENSE`-Datei.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
